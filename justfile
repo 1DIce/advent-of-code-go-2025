@@ -6,3 +6,9 @@ skeleton day:
 
 run day part:
   cd ./day{{day}} && go run ./main.go -part {{part}} 
+
+test day part:
+  cd ./day{{day}} && go test . -v -run Test_part{{part}}$
+
+
+
